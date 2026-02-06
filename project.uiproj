@@ -1,0 +1,6 @@
+{
+  "Name": "FinCorp Carga de Proveedores",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework",
+  "MainFile": "Main.xaml"
+}

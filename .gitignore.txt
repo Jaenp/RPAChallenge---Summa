@@ -1,0 +1,75 @@
+####################################
+# UiPath specific
+####################################
+
+# Directorios de ejecución
+.project/
+.local/
+.settings/
+
+# Logs
+*.log
+Logs/
+logs/
+
+# Screenshots y dumps
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.dmp
+
+# Archivos temporales UiPath
+*.tmp
+*.temp
+*.bak
+
+# Orchestrator / ejecución
+.orchestrator/
+.nupkg
+
+####################################
+# Packages (NO versionar)
+####################################
+packages/
+Packages/
+
+####################################
+# Configuración local / sensible
+####################################
+projectSettings.json
+*.credential
+*.secret
+
+####################################
+# Windows
+####################################
+Thumbs.db
+desktop.ini
+
+####################################
+# Visual Studio / C#
+####################################
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+####################################
+# Excel temporales
+####################################
+~$*.xlsx
+~$*.xls
+
+####################################
+# JSON temporales
+####################################
+*.json.bak
+*.json.tmp
+
+####################################
+# Otros
+####################################
+.env
+.idea/
